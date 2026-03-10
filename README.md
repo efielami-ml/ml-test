@@ -1,2 +1,3 @@
 # ml-test
-Demo for github class
+Demo for github class!
+Thrive ML Class
